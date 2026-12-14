@@ -63,6 +63,7 @@
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0075-sort-colors) |
@@ -142,6 +143,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0001-two-sum) |
 | [0496-next-greater-element-i](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0496-next-greater-element-i) |
 | [1096-brace-expansion-ii](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/1096-brace-expansion-ii) |
 | [1357-apply-discount-every-n-orders](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/1357-apply-discount-every-n-orders) |
