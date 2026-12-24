@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/1140-stone-game-ii) |
@@ -563,4 +564,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/2301-match-substring-after-replacement) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/STEALTH002/PRACTICE_DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
